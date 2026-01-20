@@ -1,0 +1,24 @@
+# MNIST Digit Classifier - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image Processing
+Pillow>=9.0.0
+
+# Numerical Computing
+numpy>=1.24.0
+
+# Web Framework for API (Phase 3)
+Flask>=2.3.0
+
+# Testing Framework
+pytest>=7.4.0
+
+# Code Quality
+flake8>=6.0.0
+
+# Optional: For better progress tracking during training
+tqdm>=4.65.0
