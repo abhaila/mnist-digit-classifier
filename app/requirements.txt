@@ -1,0 +1,25 @@
+# Streamlit Web Application Dependencies
+# Install with: pip install -r requirements.txt
+
+# Web Framework
+streamlit>=1.28.0
+
+# Canvas Drawing Component
+streamlit-drawable-canvas>=0.9.3
+
+# Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image Processing
+Pillow>=10.0.0
+scipy>=1.11.0
+
+# Data Processing
+numpy>=1.24.0
+
+# Visualization
+plotly>=5.17.0
+
+# Note: Parent directory model requirements are inherited
+# Ensure you have also installed dependencies from ../requirements.txt
